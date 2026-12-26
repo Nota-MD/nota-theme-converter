@@ -8,7 +8,7 @@
     "type": "git",
     "url": "git+https://github.com/Nota-MD/Nota-theme-converter.git"
   },
-  "homepage": "https://nota-md.github.io/Nota-theme-converter/",
+  "homepage": "https://nota-md.github.io/nota-theme-converter/",
   "scripts": {
     "test": "node tests/theme-converter.test.mjs",
     "start": "python3 -m http.server 8000"

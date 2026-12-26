@@ -6,7 +6,7 @@ themes without uploading the source files.
 
 The converter is deployed independently from the main website:
 
-<https://nota-md.github.io/Nota-theme-converter/>
+<https://nota-md.github.io/nota-theme-converter/>
 
 ## Separate pipelines
 
